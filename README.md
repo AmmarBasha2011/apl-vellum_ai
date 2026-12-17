@@ -1,11 +1,11 @@
-# مكتبة vellum_ai للغة APL
+# مكتبة vellum للغة APL
 
-مكتبة vellum_ai للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vellum`.
+مكتبة vellum للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vellum`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل vellum_ai
+عمار مكتبة تحميل vellum
 ```
 
 أو من داخل مشروعك:
