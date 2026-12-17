@@ -1,0 +1,20 @@
+{
+  "name": "vellum_ai",
+  "package": "vellum-ai",
+  "version": "1.0.0",
+  "title": "مكتبة vellum_ai للغة APL",
+  "description": "مكتبة vellum_ai للغة APL. كلمات عربية للغة APL تلف حزمة vellum.",
+  "entry": "vellum_ai_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vellum-ai"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vellum_ai"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vellum_ai"
+}
