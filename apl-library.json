@@ -1,21 +1,20 @@
 {
-  "name": "vellum",
-  "package": "vellum-ai",
-  "version": "1.0.0",
-  "title": "مكتبة vellum للغة APL",
-  "description": "مكتبة vellum للغة APL. كلمات عربية للغة APL تلف حزمة vellum. vellum (~) is ours, not upstream's: the row installed nothing and its module comes from this distribution.",
-  "entry": "vellum_ai_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "vellum-ai",
-    "vellum"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "vellum_ai"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-vellum_ai"
+ "name": "vellum",
+ "package": "vellum-ai",
+ "version": "1.0.0",
+ "title": "مكتبة vellum للغة APL",
+ "description": "مكتبة vellum للغة APL. كلمات عربية للغة APL تلف حزمة vellum. vellum (~) is ours, not upstream's: the row installed nothing and its module comes from this distribution.",
+ "entry": "vellum_ai_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "vellum-ai"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "vellum_ai"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-vellum_ai"
 }
